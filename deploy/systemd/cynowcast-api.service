@@ -1,0 +1,16 @@
+[Unit]
+Description=cynowcast api
+After=network-online.target
+
+
+[Service]
+WorkingDirectory=/home/erol/projects/cynowcasting/engine
+Environment=PATH=/usr/local/bin:/home/erol/.local/bin:/usr/local/bin:/usr/bin:/bin
+ExecStart=/home/erol/.local/bin/uv run uvicorn cynowcast.service.api:app --host 127.0.0.1 --port 8000
+Restart=always
+RestartSec=20
+StandardOutput=append:/home/erol/projects/cynowcasting/data/logs/api.out
+StandardError=append:/home/erol/projects/cynowcasting/data/logs/api.out
+
+[Install]
+WantedBy=default.target

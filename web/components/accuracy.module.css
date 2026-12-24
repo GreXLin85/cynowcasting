@@ -1,0 +1,17 @@
+.root { display: flex; flex-direction: column; gap: 8px; }
+.back { color: var(--text-3); font-size: 14px; text-decoration: none; height: 44px; display: flex; align-items: center; }
+.h1 { font-size: 28px; font-weight: 600; letter-spacing: -0.01em; }
+.h2 { font-size: 17px; font-weight: 600; margin-top: 24px; }
+.lead { font-size: 18px; line-height: 1.4; }
+.muted { color: var(--text-3); font-size: 13px; line-height: 1.45; }
+.tiles { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-top: 8px; }
+.tiles div { background: var(--surface); border-radius: var(--radius); padding: 12px 8px; display: flex; flex-direction: column; align-items: center; gap: 2px; }
+.tiles b { font-size: 22px; font-weight: 600; }
+.tiles span { font-size: 11px; color: var(--text-3); text-align: center; }
+.list { list-style: none; display: flex; flex-direction: column; }
+.list li { display: flex; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--line); font-size: 14px; }
+.icon { width: 20px; flex: none; }
+.table { width: 100%; border-collapse: collapse; font-size: 14px; }
+.table th { font-weight: 500; color: var(--text-3); font-size: 12px; text-align: right; padding: 6px 0; }
+.table td { padding: 8px 0; border-top: 1px solid var(--line); text-align: right; }
+.table th:first-child, .table td:first-child { text-align: left; }

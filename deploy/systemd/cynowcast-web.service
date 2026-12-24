@@ -1,0 +1,16 @@
+[Unit]
+Description=cynowcast web
+After=network-online.target
+After=cynowcast-api.service
+
+[Service]
+WorkingDirectory=/home/erol/projects/cynowcasting/web
+Environment=PATH=/usr/local/bin:/home/erol/.local/bin:/usr/local/bin:/usr/bin:/bin
+ExecStart=/usr/local/bin/pnpm start --port 3000
+Restart=always
+RestartSec=20
+StandardOutput=append:/home/erol/projects/cynowcasting/data/logs/web.out
+StandardError=append:/home/erol/projects/cynowcasting/data/logs/web.out
+
+[Install]
+WantedBy=default.target

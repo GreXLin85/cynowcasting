@@ -1,0 +1,726 @@
+{
+ "detection": {
+  "SYNOP tümü": {
+   "A operasyonel": {
+    "n": 979,
+    "wet": 99,
+    "hit": 56,
+    "miss": 43,
+    "false": 113,
+    "pod": 0.566,
+    "far": 0.669,
+    "csi": 0.264
+   },
+   "B clutter v2": {
+    "n": 979,
+    "wet": 99,
+    "hit": 56,
+    "miss": 43,
+    "false": 114,
+    "pod": 0.566,
+    "far": 0.671,
+    "csi": 0.263
+   },
+   "C v2+speckle": {
+    "n": 979,
+    "wet": 99,
+    "hit": 49,
+    "miss": 50,
+    "false": 95,
+    "pod": 0.495,
+    "far": 0.66,
+    "csi": 0.253
+   },
+   "D v2+speckle+VPR": {
+    "n": 979,
+    "wet": 99,
+    "hit": 52,
+    "miss": 47,
+    "false": 111,
+    "pod": 0.525,
+    "far": 0.681,
+    "csi": 0.248
+   },
+   "E v2+VPR": {
+    "n": 979,
+    "wet": 99,
+    "hit": 55,
+    "miss": 44,
+    "false": 133,
+    "pod": 0.556,
+    "far": 0.707,
+    "csi": 0.237
+   },
+   "F v2+VPR+hafif speckle": {
+    "n": 979,
+    "wet": 99,
+    "hit": 55,
+    "miss": 44,
+    "false": 124,
+    "pod": 0.556,
+    "far": 0.693,
+    "csi": 0.247
+   },
+   "G v2+hafif speckle": {
+    "n": 979,
+    "wet": 99,
+    "hit": 54,
+    "miss": 45,
+    "false": 104,
+    "pod": 0.545,
+    "far": 0.658,
+    "csi": 0.266
+   }
+  },
+  "SYNOP kuzey": {
+   "A operasyonel": {
+    "n": 777,
+    "wet": 87,
+    "hit": 47,
+    "miss": 40,
+    "false": 96,
+    "pod": 0.54,
+    "far": 0.671,
+    "csi": 0.257
+   },
+   "B clutter v2": {
+    "n": 777,
+    "wet": 87,
+    "hit": 47,
+    "miss": 40,
+    "false": 96,
+    "pod": 0.54,
+    "far": 0.671,
+    "csi": 0.257
+   },
+   "C v2+speckle": {
+    "n": 777,
+    "wet": 87,
+    "hit": 42,
+    "miss": 45,
+    "false": 80,
+    "pod": 0.483,
+    "far": 0.656,
+    "csi": 0.251
+   },
+   "D v2+speckle+VPR": {
+    "n": 777,
+    "wet": 87,
+    "hit": 44,
+    "miss": 43,
+    "false": 92,
+    "pod": 0.506,
+    "far": 0.676,
+    "csi": 0.246
+   },
+   "E v2+VPR": {
+    "n": 777,
+    "wet": 87,
+    "hit": 46,
+    "miss": 41,
+    "false": 112,
+    "pod": 0.529,
+    "far": 0.709,
+    "csi": 0.231
+   },
+   "F v2+VPR+hafif speckle": {
+    "n": 777,
+    "wet": 87,
+    "hit": 46,
+    "miss": 41,
+    "false": 104,
+    "pod": 0.529,
+    "far": 0.693,
+    "csi": 0.241
+   },
+   "G v2+hafif speckle": {
+    "n": 777,
+    "wet": 87,
+    "hit": 45,
+    "miss": 42,
+    "false": 88,
+    "pod": 0.517,
+    "far": 0.662,
+    "csi": 0.257
+   }
+  },
+  "SYNOP güney": {
+   "A operasyonel": {
+    "n": 202,
+    "wet": 12,
+    "hit": 9,
+    "miss": 3,
+    "false": 17,
+    "pod": 0.75,
+    "far": 0.654,
+    "csi": 0.31
+   },
+   "B clutter v2": {
+    "n": 202,
+    "wet": 12,
+    "hit": 9,
+    "miss": 3,
+    "false": 18,
+    "pod": 0.75,
+    "far": 0.667,
+    "csi": 0.3
+   },
+   "C v2+speckle": {
+    "n": 202,
+    "wet": 12,
+    "hit": 7,
+    "miss": 5,
+    "false": 15,
+    "pod": 0.583,
+    "far": 0.682,
+    "csi": 0.259
+   },
+   "D v2+speckle+VPR": {
+    "n": 202,
+    "wet": 12,
+    "hit": 8,
+    "miss": 4,
+    "false": 19,
+    "pod": 0.667,
+    "far": 0.704,
+    "csi": 0.258
+   },
+   "E v2+VPR": {
+    "n": 202,
+    "wet": 12,
+    "hit": 9,
+    "miss": 3,
+    "false": 21,
+    "pod": 0.75,
+    "far": 0.7,
+    "csi": 0.273
+   },
+   "F v2+VPR+hafif speckle": {
+    "n": 202,
+    "wet": 12,
+    "hit": 9,
+    "miss": 3,
+    "false": 20,
+    "pod": 0.75,
+    "far": 0.69,
+    "csi": 0.281
+   },
+   "G v2+hafif speckle": {
+    "n": 202,
+    "wet": 12,
+    "hit": 9,
+    "miss": 3,
+    "false": 16,
+    "pod": 0.75,
+    "far": 0.64,
+    "csi": 0.321
+   }
+  },
+  "Girne 17510": {
+   "A operasyonel": {
+    "n": 73,
+    "wet": 4,
+    "hit": 3,
+    "miss": 1,
+    "false": 13,
+    "pod": 0.75,
+    "far": 0.812,
+    "csi": 0.176
+   },
+   "B clutter v2": {
+    "n": 73,
+    "wet": 4,
+    "hit": 3,
+    "miss": 1,
+    "false": 13,
+    "pod": 0.75,
+    "far": 0.812,
+    "csi": 0.176
+   },
+   "C v2+speckle": {
+    "n": 73,
+    "wet": 4,
+    "hit": 2,
+    "miss": 2,
+    "false": 8,
+    "pod": 0.5,
+    "far": 0.8,
+    "csi": 0.167
+   },
+   "D v2+speckle+VPR": {
+    "n": 73,
+    "wet": 4,
+    "hit": 2,
+    "miss": 2,
+    "false": 11,
+    "pod": 0.5,
+    "far": 0.846,
+    "csi": 0.133
+   },
+   "E v2+VPR": {
+    "n": 73,
+    "wet": 4,
+    "hit": 2,
+    "miss": 2,
+    "false": 14,
+    "pod": 0.5,
+    "far": 0.875,
+    "csi": 0.111
+   },
+   "F v2+VPR+hafif speckle": {
+    "n": 73,
+    "wet": 4,
+    "hit": 2,
+    "miss": 2,
+    "false": 12,
+    "pod": 0.5,
+    "far": 0.857,
+    "csi": 0.125
+   },
+   "G v2+hafif speckle": {
+    "n": 73,
+    "wet": 4,
+    "hit": 2,
+    "miss": 2,
+    "false": 10,
+    "pod": 0.5,
+    "far": 0.833,
+    "csi": 0.143
+   }
+  },
+  "Netatmo": {
+   "A operasyonel": {
+    "n": 426,
+    "wet": 66,
+    "hit": 25,
+    "miss": 41,
+    "false": 52,
+    "pod": 0.379,
+    "far": 0.675,
+    "csi": 0.212
+   },
+   "B clutter v2": {
+    "n": 426,
+    "wet": 66,
+    "hit": 25,
+    "miss": 41,
+    "false": 52,
+    "pod": 0.379,
+    "far": 0.675,
+    "csi": 0.212
+   },
+   "C v2+speckle": {
+    "n": 426,
+    "wet": 66,
+    "hit": 25,
+    "miss": 41,
+    "false": 47,
+    "pod": 0.379,
+    "far": 0.653,
+    "csi": 0.221
+   },
+   "D v2+speckle+VPR": {
+    "n": 426,
+    "wet": 66,
+    "hit": 26,
+    "miss": 40,
+    "false": 50,
+    "pod": 0.394,
+    "far": 0.658,
+    "csi": 0.224
+   },
+   "E v2+VPR": {
+    "n": 426,
+    "wet": 66,
+    "hit": 27,
+    "miss": 39,
+    "false": 57,
+    "pod": 0.409,
+    "far": 0.679,
+    "csi": 0.22
+   },
+   "F v2+VPR+hafif speckle": {
+    "n": 426,
+    "wet": 66,
+    "hit": 27,
+    "miss": 39,
+    "false": 54,
+    "pod": 0.409,
+    "far": 0.667,
+    "csi": 0.225
+   },
+   "G v2+hafif speckle": {
+    "n": 426,
+    "wet": 66,
+    "hit": 25,
+    "miss": 41,
+    "false": 51,
+    "pod": 0.379,
+    "far": 0.671,
+    "csi": 0.214
+   }
+  },
+  "AWS": {
+   "A operasyonel": {
+    "n": 1075,
+    "wet": 222,
+    "hit": 99,
+    "miss": 123,
+    "false": 123,
+    "pod": 0.446,
+    "far": 0.554,
+    "csi": 0.287
+   },
+   "B clutter v2": {
+    "n": 1075,
+    "wet": 222,
+    "hit": 99,
+    "miss": 123,
+    "false": 124,
+    "pod": 0.446,
+    "far": 0.556,
+    "csi": 0.286
+   },
+   "C v2+speckle": {
+    "n": 1075,
+    "wet": 222,
+    "hit": 93,
+    "miss": 129,
+    "false": 104,
+    "pod": 0.419,
+    "far": 0.528,
+    "csi": 0.285
+   },
+   "D v2+speckle+VPR": {
+    "n": 1075,
+    "wet": 222,
+    "hit": 117,
+    "miss": 105,
+    "false": 125,
+    "pod": 0.527,
+    "far": 0.517,
+    "csi": 0.337
+   },
+   "E v2+VPR": {
+    "n": 1075,
+    "wet": 222,
+    "hit": 121,
+    "miss": 101,
+    "false": 147,
+    "pod": 0.545,
+    "far": 0.549,
+    "csi": 0.328
+   },
+   "F v2+VPR+hafif speckle": {
+    "n": 1075,
+    "wet": 222,
+    "hit": 120,
+    "miss": 102,
+    "false": 140,
+    "pod": 0.541,
+    "far": 0.538,
+    "csi": 0.331
+   },
+   "G v2+hafif speckle": {
+    "n": 1075,
+    "wet": 222,
+    "hit": 99,
+    "miss": 123,
+    "false": 116,
+    "pod": 0.446,
+    "far": 0.54,
+    "csi": 0.293
+   }
+  },
+  "tümü <60 km": {
+   "A operasyonel": {
+    "n": 2211,
+    "wet": 336,
+    "hit": 147,
+    "miss": 189,
+    "false": 250,
+    "pod": 0.438,
+    "far": 0.63,
+    "csi": 0.251
+   },
+   "B clutter v2": {
+    "n": 2211,
+    "wet": 336,
+    "hit": 147,
+    "miss": 189,
+    "false": 252,
+    "pod": 0.438,
+    "far": 0.632,
+    "csi": 0.25
+   },
+   "C v2+speckle": {
+    "n": 2211,
+    "wet": 336,
+    "hit": 138,
+    "miss": 198,
+    "false": 214,
+    "pod": 0.411,
+    "far": 0.608,
+    "csi": 0.251
+   },
+   "D v2+speckle+VPR": {
+    "n": 2211,
+    "wet": 336,
+    "hit": 165,
+    "miss": 171,
+    "false": 250,
+    "pod": 0.491,
+    "far": 0.602,
+    "csi": 0.282
+   },
+   "E v2+VPR": {
+    "n": 2211,
+    "wet": 336,
+    "hit": 171,
+    "miss": 165,
+    "false": 291,
+    "pod": 0.509,
+    "far": 0.63,
+    "csi": 0.273
+   },
+   "F v2+VPR+hafif speckle": {
+    "n": 2211,
+    "wet": 336,
+    "hit": 170,
+    "miss": 166,
+    "false": 277,
+    "pod": 0.506,
+    "far": 0.62,
+    "csi": 0.277
+   },
+   "G v2+hafif speckle": {
+    "n": 2211,
+    "wet": 336,
+    "hit": 146,
+    "miss": 190,
+    "false": 235,
+    "pod": 0.435,
+    "far": 0.617,
+    "csi": 0.256
+   }
+  },
+  "tümü ≥60 km": {
+   "A operasyonel": {
+    "n": 269,
+    "wet": 51,
+    "hit": 33,
+    "miss": 18,
+    "false": 38,
+    "pod": 0.647,
+    "far": 0.535,
+    "csi": 0.371
+   },
+   "B clutter v2": {
+    "n": 269,
+    "wet": 51,
+    "hit": 33,
+    "miss": 18,
+    "false": 38,
+    "pod": 0.647,
+    "far": 0.535,
+    "csi": 0.371
+   },
+   "C v2+speckle": {
+    "n": 269,
+    "wet": 51,
+    "hit": 29,
+    "miss": 22,
+    "false": 32,
+    "pod": 0.569,
+    "far": 0.525,
+    "csi": 0.349
+   },
+   "D v2+speckle+VPR": {
+    "n": 269,
+    "wet": 51,
+    "hit": 30,
+    "miss": 21,
+    "false": 36,
+    "pod": 0.588,
+    "far": 0.545,
+    "csi": 0.345
+   },
+   "E v2+VPR": {
+    "n": 269,
+    "wet": 51,
+    "hit": 32,
+    "miss": 19,
+    "false": 46,
+    "pod": 0.627,
+    "far": 0.59,
+    "csi": 0.33
+   },
+   "F v2+VPR+hafif speckle": {
+    "n": 269,
+    "wet": 51,
+    "hit": 32,
+    "miss": 19,
+    "false": 41,
+    "pod": 0.627,
+    "far": 0.562,
+    "csi": 0.348
+   },
+   "G v2+hafif speckle": {
+    "n": 269,
+    "wet": 51,
+    "hit": 32,
+    "miss": 19,
+    "false": 36,
+    "pod": 0.627,
+    "far": 0.529,
+    "csi": 0.368
+   }
+  }
+ },
+ "intensity": {
+  "AWS": {
+   "A operasyonel": {
+    "n": 40,
+    "med": [
+     0.99,
+     0.67,
+     NaN
+    ],
+    "slope_per100km": 0.796,
+    "iqr": 0.553
+   },
+   "B clutter v2": {
+    "n": 40,
+    "med": [
+     0.99,
+     0.67,
+     NaN
+    ],
+    "slope_per100km": 0.796,
+    "iqr": 0.553
+   },
+   "C v2+speckle": {
+    "n": 40,
+    "med": [
+     0.99,
+     0.67,
+     NaN
+    ],
+    "slope_per100km": 0.796,
+    "iqr": 0.553
+   },
+   "D v2+speckle+VPR": {
+    "n": 51,
+    "med": [
+     1.05,
+     0.76,
+     NaN
+    ],
+    "slope_per100km": 0.909,
+    "iqr": 0.55
+   },
+   "E v2+VPR": {
+    "n": 52,
+    "med": [
+     1.05,
+     0.76,
+     NaN
+    ],
+    "slope_per100km": 0.919,
+    "iqr": 0.553
+   },
+   "F v2+VPR+hafif speckle": {
+    "n": 51,
+    "med": [
+     1.05,
+     0.76,
+     NaN
+    ],
+    "slope_per100km": 0.908,
+    "iqr": 0.55
+   },
+   "G v2+hafif speckle": {
+    "n": 40,
+    "med": [
+     0.99,
+     0.67,
+     NaN
+    ],
+    "slope_per100km": 0.796,
+    "iqr": 0.553
+   }
+  },
+  "Netatmo": {
+   "A operasyonel": {
+    "n": 10,
+    "med": [
+     NaN,
+     0.8,
+     NaN
+    ],
+    "slope_per100km": -0.095,
+    "iqr": 0.969
+   },
+   "B clutter v2": {
+    "n": 10,
+    "med": [
+     NaN,
+     0.8,
+     NaN
+    ],
+    "slope_per100km": -0.095,
+    "iqr": 0.969
+   },
+   "C v2+speckle": {
+    "n": 10,
+    "med": [
+     NaN,
+     0.8,
+     NaN
+    ],
+    "slope_per100km": -0.095,
+    "iqr": 0.969
+   },
+   "D v2+speckle+VPR": {
+    "n": 12,
+    "med": [
+     0.82,
+     0.77,
+     NaN
+    ],
+    "slope_per100km": -0.108,
+    "iqr": 0.575
+   },
+   "E v2+VPR": {
+    "n": 12,
+    "med": [
+     0.82,
+     0.77,
+     NaN
+    ],
+    "slope_per100km": -0.108,
+    "iqr": 0.575
+   },
+   "F v2+VPR+hafif speckle": {
+    "n": 12,
+    "med": [
+     0.82,
+     0.77,
+     NaN
+    ],
+    "slope_per100km": -0.108,
+    "iqr": 0.575
+   },
+   "G v2+hafif speckle": {
+    "n": 10,
+    "med": [
+     NaN,
+     0.8,
+     NaN
+    ],
+    "slope_per100km": -0.095,
+    "iqr": 0.969
+   }
+  }
+ }
+}

@@ -1,0 +1,52 @@
+Pysteps configuration file found at: /home/erol/projects/cynowcasting/engine/.venv/lib/python3.12/site-packages/pysteps/pystepsrc
+
+kareler 413 2026-12-09 23:53:47+00:00 2026-12-12 18:16:54+00:00
+rapor 741 ıslak 76
+tahmin gereken t0 65 önbellekte 65
+eşleşen rapor 741 ıslak 76
+
+| Grup | Model | n (ıslak) | isabet/kaçan/yanlış alarm | POD | FAR | CSI | BSS |
+|---|---|---|---|---|---|---|---|
+| tümü | radar analizi (gözlem anı) | 741 (76) | 41/35/78 | 0.539 | 0.655 | 0.266 | -0.657 |
+| tümü | tahmin P≥0.5 (karma) | 741 (76) | 15/61/12 | 0.197 | 0.444 | 0.17 | 0.124 |
+| tümü | tahmin P≥0.2 (karma) | 741 (76) | 28/48/22 | 0.368 | 0.44 | 0.286 | 0.124 |
+| tümü | tahmin P≥0.5 (saf STEPS) | 741 (76) | 17/59/18 | 0.224 | 0.514 | 0.181 | 0.061 |
+| tümü | persistans 2 km | 741 (76) | 18/58/22 | 0.237 | 0.55 | 0.184 | -0.173 |
+| tümü | persistans 10 km | 741 (76) | 43/33/115 | 0.566 | 0.728 | 0.225 | -1.17 |
+| kuzey (KKTC) | radar analizi (gözlem anı) | 589 (66) | 34/32/67 | 0.515 | 0.663 | 0.256 | -0.689 |
+| kuzey (KKTC) | tahmin P≥0.5 (karma) | 589 (66) | 11/55/11 | 0.167 | 0.5 | 0.143 | 0.087 |
+| kuzey (KKTC) | tahmin P≥0.2 (karma) | 589 (66) | 22/44/18 | 0.333 | 0.45 | 0.262 | 0.087 |
+| kuzey (KKTC) | tahmin P≥0.5 (saf STEPS) | 589 (66) | 13/53/9 | 0.197 | 0.409 | 0.173 | 0.086 |
+| kuzey (KKTC) | persistans 2 km | 589 (66) | 17/49/21 | 0.258 | 0.553 | 0.195 | -0.194 |
+| kuzey (KKTC) | persistans 10 km | 589 (66) | 36/30/76 | 0.545 | 0.679 | 0.254 | -0.809 |
+| güney | radar analizi (gözlem anı) | 152 (10) | 7/3/11 | 0.7 | 0.611 | 0.333 | -0.499 |
+| güney | tahmin P≥0.5 (karma) | 152 (10) | 4/6/1 | 0.4 | 0.2 | 0.364 | 0.328 |
+| güney | tahmin P≥0.2 (karma) | 152 (10) | 6/4/4 | 0.6 | 0.4 | 0.429 | 0.328 |
+| güney | tahmin P≥0.5 (saf STEPS) | 152 (10) | 4/6/9 | 0.4 | 0.692 | 0.211 | -0.119 |
+| güney | persistans 2 km | 152 (10) | 1/9/1 | 0.1 | 0.5 | 0.091 | -0.07 |
+| güney | persistans 10 km | 152 (10) | 7/3/39 | 0.7 | 0.848 | 0.143 | -3.496 |
+| Girne 17510 | radar analizi (gözlem anı) | 57 (4) | 3/1/12 | 0.75 | 0.8 | 0.188 | -2.495 |
+| Girne 17510 | tahmin P≥0.5 (karma) | 57 (4) | 2/2/3 | 0.5 | 0.6 | 0.286 | -0.094 |
+| Girne 17510 | tahmin P≥0.2 (karma) | 57 (4) | 2/2/6 | 0.5 | 0.75 | 0.2 | -0.094 |
+| Girne 17510 | tahmin P≥0.5 (saf STEPS) | 57 (4) | 2/2/2 | 0.5 | 0.5 | 0.333 | -0.019 |
+| Girne 17510 | persistans 2 km | 57 (4) | 1/3/9 | 0.25 | 0.9 | 0.077 | -2.226 |
+| Girne 17510 | persistans 10 km | 57 (4) | 4/0/14 | 1.0 | 0.778 | 0.222 | -2.764 |
+
+İstasyon bazında (radar analizi | tahmin P≥0.5): isabet/kaçan/yanlış
+  17500 Güzelyurt    ıslak  5/32  radar 1/4/3  tahmin 0/5/0
+  17501 Lefke        ıslak 11/64  radar 3/8/1  tahmin 1/10/0
+  17505 Akdeniz      ıslak  5/56  radar 4/1/6  tahmin 0/5/0
+  17507 Yeşilırmak   ıslak  6/65  radar 1/5/6  tahmin 0/6/0
+  17510 Girne        ıslak  4/57  radar 3/1/12  tahmin 2/2/3
+  17515 Lefkoşa      ıslak  9/65  radar 7/2/8  tahmin 5/4/1
+  17530 Geçitkale    ıslak  6/65  radar 4/2/10  tahmin 1/5/2
+  17535 İskele       ıslak  0/65  radar 0/0/9  tahmin 0/0/5
+  17547 Dipkarpaz    ıslak 13/60  radar 7/6/4  tahmin 1/12/0
+  17550 Yenierenköy  ıslak  7/60  radar 4/3/8  tahmin 1/6/0
+  17600 Baf          ıslak  3/32  radar 0/3/1  tahmin 0/3/1
+  17601 Akrotiri     ıslak  0/42  radar 0/0/4  tahmin 0/0/0
+  17607 Athalassa    ıslak  2/57  radar 2/0/6  tahmin 0/2/0
+  17609 Larnaka      ıslak  5/21  radar 5/0/0  tahmin 4/1/0
+
+Girne ıslak saatleri: [('12-11T07:00', 1, 0.9), ('12-11T08:00', 1, 0.05), ('12-11T18:00', 0, 0.05), ('12-11T20:00', 1, 0.68)]
+Girne radar-ıslak / istasyon-kuru: [('12-10T20:00', 0.06), ('12-10T23:00', 0.01), ('12-11T00:00', 0.13), ('12-11T01:00', 0.17), ('12-11T11:00', 0.05), ('12-11T12:00', 0.85), ('12-11T15:00', 0.06), ('12-11T16:00', 0.23), ('12-11T19:00', 0.52), ('12-12T08:00', 0.01), ('12-12T09:00', 0.92), ('12-12T16:00', 0.11)]

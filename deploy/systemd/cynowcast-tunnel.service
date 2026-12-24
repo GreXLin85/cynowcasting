@@ -1,0 +1,13 @@
+[Unit]
+Description=cynowcast Cloudflare hizli tuneli (:3000)
+After=network-online.target cynowcast-web.service
+
+[Service]
+ExecStart=/home/erol/.local/bin/cloudflared tunnel --no-autoupdate --url http://127.0.0.1:3000
+Restart=always
+RestartSec=20
+StandardOutput=append:/home/erol/projects/cynowcasting/data/logs/tunnel.out
+StandardError=append:/home/erol/projects/cynowcasting/data/logs/tunnel.out
+
+[Install]
+WantedBy=default.target

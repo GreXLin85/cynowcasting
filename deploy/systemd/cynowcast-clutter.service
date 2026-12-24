@@ -1,0 +1,14 @@
+[Unit]
+Description=cynowcast clutter v2 haritasi (son 7 gun, gunluk) — EXP-015
+RequiresMountsFor=/mnt/cydata
+
+[Service]
+Type=oneshot
+WorkingDirectory=/home/erol/projects/cynowcasting/engine
+Environment=PATH=/usr/local/bin:/home/erol/.local/bin:/usr/bin:/bin
+Nice=10
+MemoryMax=1200M
+MemorySwapMax=128M
+ExecStart=/home/erol/.local/bin/uv run python -m cynowcast.qc.clutter build
+StandardOutput=append:/home/erol/projects/cynowcasting/data/logs/clutter.out
+StandardError=append:/home/erol/projects/cynowcasting/data/logs/clutter.out

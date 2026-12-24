@@ -1,0 +1,134 @@
+{
+ "hepsi/ilk yarı|off": {
+  "POD": 0.634,
+  "FAR": 0.176,
+  "CSI": 0.558,
+  "Brier": 0.127,
+  "ort_P": 0.281,
+  "ort_y": 0.338
+ },
+ "hepsi/ilk yarı|rfi": {
+  "POD": 0.632,
+  "FAR": 0.171,
+  "CSI": 0.559,
+  "Brier": 0.128,
+  "ort_P": 0.279,
+  "ort_y": 0.338,
+  "dBrier_ga": [
+   -0.0001,
+   0.0008
+  ],
+  "dCSI_ga": [
+   -0.002,
+   0.006
+  ]
+ },
+ "hepsi/ikinci yarı|off": {
+  "POD": 0.258,
+  "FAR": 0.323,
+  "CSI": 0.23,
+  "Brier": 0.143,
+  "ort_P": 0.111,
+  "ort_y": 0.203
+ },
+ "hepsi/ikinci yarı|rfi": {
+  "POD": 0.254,
+  "FAR": 0.295,
+  "CSI": 0.23,
+  "Brier": 0.142,
+  "ort_P": 0.104,
+  "ort_y": 0.203,
+  "dBrier_ga": [
+   -0.0037,
+   0.0009
+  ],
+  "dCSI_ga": [
+   -0.002,
+   0.004
+  ]
+ },
+ "şu an kuru/ikinci yarı|off": {
+  "POD": 0.202,
+  "FAR": 0.491,
+  "CSI": 0.169,
+  "Brier": 0.109,
+  "ort_P": 0.087,
+  "ort_y": 0.134
+ },
+ "şu an kuru/ikinci yarı|rfi": {
+  "POD": 0.198,
+  "FAR": 0.456,
+  "CSI": 0.17,
+  "Brier": 0.106,
+  "ort_P": 0.079,
+  "ort_y": 0.134,
+  "dBrier_ga": [
+   -0.0045,
+   0.0001
+  ],
+  "dCSI_ga": [
+   -0.003,
+   0.005
+  ]
+ },
+ "kuzey/tümü|off": {
+  "POD": 0.485,
+  "FAR": 0.475,
+  "CSI": 0.337,
+  "Brier": 0.122,
+  "ort_P": 0.16,
+  "ort_y": 0.154
+ },
+ "kuzey/tümü|rfi": {
+  "POD": 0.485,
+  "FAR": 0.475,
+  "CSI": 0.337,
+  "Brier": 0.122,
+  "ort_P": 0.16,
+  "ort_y": 0.154,
+  "dBrier_ga": [
+   -0.0,
+   0.0001
+  ],
+  "dCSI_ga": [
+   0.0,
+   0.0
+  ]
+ },
+ "kuzey/ikinci yarı|off": {
+  "POD": 0.4,
+  "FAR": 0.562,
+  "CSI": 0.264,
+  "Brier": 0.111,
+  "ort_P": 0.122,
+  "ort_y": 0.115
+ },
+ "kuzey/ikinci yarı|rfi": {
+  "POD": 0.4,
+  "FAR": 0.562,
+  "CSI": 0.264,
+  "Brier": 0.111,
+  "ort_P": 0.121,
+  "ort_y": 0.115,
+  "dBrier_ga": [
+   -0.0001,
+   0.0001
+  ],
+  "dCSI_ga": [
+   0.0,
+   0.0
+  ]
+ },
+ "girne|off": {
+  "POD": 0.46,
+  "FAR": 0.11,
+  "CSI": 0.436,
+  "Brier": 0.131
+ },
+ "girne|rfi": {
+  "POD": 0.46,
+  "FAR": 0.11,
+  "CSI": 0.436,
+  "Brier": 0.1309
+ }
+}

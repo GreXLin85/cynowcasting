@@ -1,0 +1,16 @@
+[Unit]
+Description=cynowcast netatmo (kisisel istasyon yagisi)
+After=network-online.target
+RequiresMountsFor=/mnt/cydata
+
+[Service]
+WorkingDirectory=/home/erol/projects/cynowcasting/engine
+Environment=PATH=/usr/local/bin:/home/erol/.local/bin:/usr/bin:/bin
+ExecStart=/home/erol/.local/bin/uv run python -m cynowcast.ingest.netatmo loop
+Restart=always
+RestartSec=60
+StandardOutput=append:/home/erol/projects/cynowcasting/data/logs/netatmo.out
+StandardError=append:/home/erol/projects/cynowcasting/data/logs/netatmo.out
+
+[Install]
+WantedBy=default.target

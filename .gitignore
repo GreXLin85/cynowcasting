@@ -1,0 +1,12 @@
+data/
+engine/.venv/
+**/__pycache__/
+web/node_modules/
+web/.next/
+*.h5
+.remember/
+.playwright-mcp/
+# büyük deney çıktıları (>10 MB, GitHub'a uygun değil)
+experiments/results/*.pkl
+experiments/results/exp010_samples.npz
+experiments/results/exp021_stats.npz

@@ -1,0 +1,113 @@
+{
+ "per_lag": {
+  "lag0_erode0": {
+   "frames": 360,
+   "echo_px": 1472858,
+   "echo_in_clear": 0.1758,
+   "strong30_in_clear": 0.3814,
+   "clear_echo_share_lca_region": 0.302
+  },
+  "lag0_erode5": {
+   "frames": 361,
+   "echo_px": 1474556,
+   "echo_in_clear": 0.0732,
+   "strong30_in_clear": 0.1895,
+   "clear_echo_share_lca_region": 0.33
+  },
+  "lag0_erode10": {
+   "frames": 365,
+   "echo_px": 1481176,
+   "echo_in_clear": 0.0343,
+   "strong30_in_clear": 0.107,
+   "clear_echo_share_lca_region": 0.351
+  },
+  "lag1_erode0": {
+   "frames": 365,
+   "echo_px": 1480679,
+   "echo_in_clear": 0.1768,
+   "strong30_in_clear": 0.3848,
+   "clear_echo_share_lca_region": 0.304
+  },
+  "lag1_erode5": {
+   "frames": 365,
+   "echo_px": 1480679,
+   "echo_in_clear": 0.0744,
+   "strong30_in_clear": 0.1973,
+   "clear_echo_share_lca_region": 0.335
+  },
+  "lag1_erode10": {
+   "frames": 366,
+   "echo_px": 1482913,
+   "echo_in_clear": 0.0351,
+   "strong30_in_clear": 0.1114,
+   "clear_echo_share_lca_region": 0.366
+  },
+  "lag2_erode0": {
+   "frames": 367,
+   "echo_px": 1482620,
+   "echo_in_clear": 0.1768,
+   "strong30_in_clear": 0.3853,
+   "clear_echo_share_lca_region": 0.306
+  },
+  "lag2_erode5": {
+   "frames": 368,
+   "echo_px": 1484211,
+   "echo_in_clear": 0.0753,
+   "strong30_in_clear": 0.1996,
+   "clear_echo_share_lca_region": 0.341
+  },
+  "lag2_erode10": {
+   "frames": 370,
+   "echo_px": 1489144,
+   "echo_in_clear": 0.0356,
+   "strong30_in_clear": 0.1085,
+   "clear_echo_share_lca_region": 0.373
+  }
+ },
+ "by_hour": {
+  "0": 0.1002,
+  "1": 0.1481,
+  "2": 0.202,
+  "3": 0.1548,
+  "4": 0.1216,
+  "5": 0.0805,
+  "6": 0.0792,
+  "7": 0.1129,
+  "8": 0.1017,
+  "9": 0.0466,
+  "10": 0.0379,
+  "11": 0.0661,
+  "12": 0.0304,
+  "13": 0.0135,
+  "14": 0.0248,
+  "15": 0.0004,
+  "16": 0.0001,
+  "17": 0.0,
+  "18": 0.002,
+  "19": 0.0535,
+  "20": 0.0542,
+  "21": 0.1126,
+  "22": 0.1031,
+  "23": 0.1309
+ },
+ "examples": [],
+ "aws_radar_wet": {
+  "a\u00e7\u0131k": {
+   "n": 7,
+   "gauge_wet_frac": 0.286
+  },
+  "bulutlu": {
+   "n": 9,
+   "gauge_wet_frac": 0.222
+  },
+  "kar\u0131\u015f\u0131k": {
+   "n": 6,
+   "gauge_wet_frac": 0.167
+  }
+ },
+ "lightning": {
+  "flash_sum": 1918.6,
+  "flash_px": 13443,
+  "flash_px_near_35dbz": 0.0
+ }
+}

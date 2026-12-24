@@ -1,0 +1,10 @@
+[Unit]
+Description=cynowcast ham arsiv sikistirma (saatlik)
+
+[Timer]
+OnCalendar=hourly
+RandomizedDelaySec=300
+Persistent=true
+
+[Install]
+WantedBy=timers.target

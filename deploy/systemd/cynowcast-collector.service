@@ -1,0 +1,16 @@
+[Unit]
+Description=cynowcast collector
+After=network-online.target
+RequiresMountsFor=/mnt/cydata
+
+[Service]
+WorkingDirectory=/home/erol/projects/cynowcasting/engine
+Environment=PATH=/usr/local/bin:/home/erol/.local/bin:/usr/local/bin:/usr/bin:/bin
+ExecStart=/home/erol/.local/bin/uv run python -m cynowcast.ingest.collector
+Restart=always
+RestartSec=20
+StandardOutput=append:/home/erol/projects/cynowcasting/data/logs/collector.out
+StandardError=append:/home/erol/projects/cynowcasting/data/logs/collector.out
+
+[Install]
+WantedBy=default.target

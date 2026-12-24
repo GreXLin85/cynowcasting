@@ -1,0 +1,16 @@
+[Unit]
+Description=cynowcast ham arsiv (data/keep) kayipsiz Zstandard sikistirma
+RequiresMountsFor=/mnt/cydata
+
+[Service]
+Type=oneshot
+WorkingDirectory=/home/erol/projects/cynowcasting/engine
+Environment=PATH=/usr/local/bin:/home/erol/.local/bin:/usr/bin:/bin
+Environment=PYTHONUNBUFFERED=1
+Nice=15
+IOSchedulingClass=idle
+MemoryMax=1200M
+MemorySwapMax=128M
+ExecStart=/home/erol/.local/bin/uv run python -m cynowcast.ingest.archive --jobs 1
+StandardOutput=append:/home/erol/projects/cynowcasting/data/logs/archive.log
+StandardError=append:/home/erol/projects/cynowcasting/data/logs/archive.log

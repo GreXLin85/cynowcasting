@@ -1,0 +1,467 @@
+{
+ "fark": {
+  "piksel": 37402,
+  "kare": 281,
+  "medyan": -9.3,
+  "p10_90": [
+   -16.4,
+   -3.1
+  ],
+  "gun": {
+   "12-10": [
+    2228,
+    -12.7
+   ],
+   "12-11": [
+    8352,
+    -9.8
+   ],
+   "12-12": [
+    3745,
+    -5.8
+   ],
+   "12-13": [
+    13795,
+    -7.9
+   ],
+   "12-14": [
+    829,
+    -17.5
+   ],
+   "12-15": [
+    6160,
+    -10.2
+   ],
+   "12-16": [
+    2293,
+    -10.3
+   ]
+  }
+ },
+ "algilama": {
+  "LCA hepsi": {
+   "9": {
+    "secim": {
+     "POD": 0.493,
+     "FAR": 0.297,
+     "CSI": 0.408,
+     "yanlis_kuru_saat": 0.0871
+    },
+    "sinama": {
+     "POD": 0.345,
+     "FAR": 0.438,
+     "CSI": 0.272,
+     "yanlis_kuru_saat": 0.0496
+    }
+   },
+   "7": {
+    "secim": {
+     "POD": 0.532,
+     "FAR": 0.321,
+     "CSI": 0.426,
+     "yanlis_kuru_saat": 0.1052
+    },
+    "sinama": {
+     "POD": 0.371,
+     "FAR": 0.477,
+     "CSI": 0.278,
+     "yanlis_kuru_saat": 0.0624
+    }
+   },
+   "5": {
+    "secim": {
+     "POD": 0.592,
+     "FAR": 0.341,
+     "CSI": 0.454,
+     "yanlis_kuru_saat": 0.1282
+    },
+    "sinama": {
+     "POD": 0.39,
+     "FAR": 0.503,
+     "CSI": 0.279,
+     "yanlis_kuru_saat": 0.0728
+    }
+   },
+   "3": {
+    "secim": {
+     "POD": 0.626,
+     "FAR": 0.398,
+     "CSI": 0.442,
+     "yanlis_kuru_saat": 0.1735
+    },
+    "sinama": {
+     "POD": 0.413,
+     "FAR": 0.563,
+     "CSI": 0.269,
+     "yanlis_kuru_saat": 0.0982
+    }
+   },
+   "1": {
+    "secim": {
+     "POD": 0.661,
+     "FAR": 0.436,
+     "CSI": 0.437,
+     "yanlis_kuru_saat": 0.2139
+    },
+    "sinama": {
+     "POD": 0.425,
+     "FAR": 0.62,
+     "CSI": 0.251,
+     "yanlis_kuru_saat": 0.1276
+    }
+   },
+   "-1": {
+    "secim": {
+     "POD": 0.697,
+     "FAR": 0.452,
+     "CSI": 0.442,
+     "yanlis_kuru_saat": 0.2411
+    },
+    "sinama": {
+     "POD": 0.441,
+     "FAR": 0.648,
+     "CSI": 0.244,
+     "yanlis_kuru_saat": 0.1496
+    }
+   },
+   "-3": {
+    "secim": {
+     "POD": 0.715,
+     "FAR": 0.472,
+     "CSI": 0.436,
+     "yanlis_kuru_saat": 0.2683
+    },
+    "sinama": {
+     "POD": 0.453,
+     "FAR": 0.669,
+     "CSI": 0.236,
+     "yanlis_kuru_saat": 0.1689
+    }
+   },
+   "-5": {
+    "secim": {
+     "POD": 0.74,
+     "FAR": 0.495,
+     "CSI": 0.429,
+     "yanlis_kuru_saat": 0.3045
+    },
+    "sinama": {
+     "POD": 0.463,
+     "FAR": 0.685,
+     "CSI": 0.23,
+     "yanlis_kuru_saat": 0.186
+    }
+   },
+   "karar": {
+    "secilen": 5,
+    "dCSI_sinama": 0.001,
+    "ga90": [
+     -0.009,
+     0.014
+    ]
+   }
+  },
+  "LCA kuzey": {
+   "9": {
+    "secim": {
+     "POD": 0.857,
+     "FAR": 0.5,
+     "CSI": 0.462,
+     "yanlis_kuru_saat": 0.1846
+    },
+    "sinama": {
+     "POD": 0.6,
+     "FAR": 0.7,
+     "CSI": 0.25,
+     "yanlis_kuru_saat": 0.1438
+    }
+   },
+   "7": {
+    "secim": {
+     "POD": 0.857,
+     "FAR": 0.52,
+     "CSI": 0.444,
+     "yanlis_kuru_saat": 0.2
+    },
+    "sinama": {
+     "POD": 0.733,
+     "FAR": 0.718,
+     "CSI": 0.256,
+     "yanlis_kuru_saat": 0.1918
+    }
+   },
+   "5": {
+    "secim": {
+     "POD": 0.929,
+     "FAR": 0.536,
+     "CSI": 0.448,
+     "yanlis_kuru_saat": 0.2308
+    },
+    "sinama": {
+     "POD": 0.8,
+     "FAR": 0.714,
+     "CSI": 0.267,
+     "yanlis_kuru_saat": 0.2055
+    }
+   },
+   "3": {
+    "secim": {
+     "POD": 0.929,
+     "FAR": 0.567,
+     "CSI": 0.419,
+     "yanlis_kuru_saat": 0.2615
+    },
+    "sinama": {
+     "POD": 0.8,
+     "FAR": 0.721,
+     "CSI": 0.261,
+     "yanlis_kuru_saat": 0.2123
+    }
+   },
+   "1": {
+    "secim": {
+     "POD": 0.929,
+     "FAR": 0.594,
+     "CSI": 0.394,
+     "yanlis_kuru_saat": 0.2923
+    },
+    "sinama": {
+     "POD": 0.8,
+     "FAR": 0.745,
+     "CSI": 0.24,
+     "yanlis_kuru_saat": 0.2397
+    }
+   },
+   "-1": {
+    "secim": {
+     "POD": 0.929,
+     "FAR": 0.594,
+     "CSI": 0.394,
+     "yanlis_kuru_saat": 0.2923
+    },
+    "sinama": {
+     "POD": 0.8,
+     "FAR": 0.755,
+     "CSI": 0.231,
+     "yanlis_kuru_saat": 0.2534
+    }
+   },
+   "-3": {
+    "secim": {
+     "POD": 0.929,
+     "FAR": 0.606,
+     "CSI": 0.382,
+     "yanlis_kuru_saat": 0.3077
+    },
+    "sinama": {
+     "POD": 0.8,
+     "FAR": 0.76,
+     "CSI": 0.226,
+     "yanlis_kuru_saat": 0.2603
+    }
+   },
+   "-5": {
+    "secim": {
+     "POD": 0.929,
+     "FAR": 0.618,
+     "CSI": 0.371,
+     "yanlis_kuru_saat": 0.3231
+    },
+    "sinama": {
+     "POD": 0.867,
+     "FAR": 0.759,
+     "CSI": 0.232,
+     "yanlis_kuru_saat": 0.2808
+    }
+   },
+   "karar": {
+    "secilen": 9,
+    "dCSI_sinama": -0.006,
+    "ga90": [
+     -0.072,
+     0.062
+    ]
+   }
+  },
+  "PFO": {
+   "9": {
+    "secim": {
+     "POD": 0.909,
+     "FAR": 0.0,
+     "CSI": 0.909,
+     "yanlis_kuru_saat": 0.0
+    },
+    "sinama": {
+     "POD": 0.857,
+     "FAR": 0.143,
+     "CSI": 0.75,
+     "yanlis_kuru_saat": 0.0208
+    }
+   },
+   "7": {
+    "secim": {
+     "POD": 0.909,
+     "FAR": 0.091,
+     "CSI": 0.833,
+     "yanlis_kuru_saat": 0.0667
+    },
+    "sinama": {
+     "POD": 1.0,
+     "FAR": 0.125,
+     "CSI": 0.875,
+     "yanlis_kuru_saat": 0.0208
+    }
+   },
+   "5": {
+    "secim": {
+     "POD": 0.909,
+     "FAR": 0.091,
+     "CSI": 0.833,
+     "yanlis_kuru_saat": 0.0667
+    },
+    "sinama": {
+     "POD": 1.0,
+     "FAR": 0.125,
+     "CSI": 0.875,
+     "yanlis_kuru_saat": 0.0208
+    }
+   },
+   "3": {
+    "secim": {
+     "POD": 0.909,
+     "FAR": 0.091,
+     "CSI": 0.833,
+     "yanlis_kuru_saat": 0.0667
+    },
+    "sinama": {
+     "POD": 1.0,
+     "FAR": 0.3,
+     "CSI": 0.7,
+     "yanlis_kuru_saat": 0.0625
+    }
+   },
+   "1": {
+    "secim": {
+     "POD": 0.909,
+     "FAR": 0.091,
+     "CSI": 0.833,
+     "yanlis_kuru_saat": 0.0667
+    },
+    "sinama": {
+     "POD": 1.0,
+     "FAR": 0.3,
+     "CSI": 0.7,
+     "yanlis_kuru_saat": 0.0625
+    }
+   },
+   "-1": {
+    "secim": {
+     "POD": 0.909,
+     "FAR": 0.167,
+     "CSI": 0.769,
+     "yanlis_kuru_saat": 0.1333
+    },
+    "sinama": {
+     "POD": 1.0,
+     "FAR": 0.3,
+     "CSI": 0.7,
+     "yanlis_kuru_saat": 0.0625
+    }
+   },
+   "-3": {
+    "secim": {
+     "POD": 0.909,
+     "FAR": 0.167,
+     "CSI": 0.769,
+     "yanlis_kuru_saat": 0.1333
+    },
+    "sinama": {
+     "POD": 1.0,
+     "FAR": 0.417,
+     "CSI": 0.583,
+     "yanlis_kuru_saat": 0.1042
+    }
+   },
+   "-5": {
+    "secim": {
+     "POD": 0.909,
+     "FAR": 0.231,
+     "CSI": 0.714,
+     "yanlis_kuru_saat": 0.2
+    },
+    "sinama": {
+     "POD": 1.0,
+     "FAR": 0.533,
+     "CSI": 0.467,
+     "yanlis_kuru_saat": 0.1667
+    }
+   },
+   "karar": {
+    "secilen": 9,
+    "dCSI_sinama": -0.125,
+    "ga90": [
+     -0.333,
+     0.0
+    ]
+   }
+  }
+ },
+ "siddet": {
+  "LCA": {
+   "hepsi": [
+    450,
+    16.9
+   ],
+   "seçim": [
+    306,
+    19.7
+   ],
+   "sınama": [
+    144,
+    11.3
+   ]
+  },
+  "LCA kuzey": {
+   "hepsi": [
+    21,
+    13.2
+   ],
+   "seçim": [
+    13,
+    12.8
+   ],
+   "sınama": [
+    8,
+    null
+   ]
+  },
+  "LCA güney": {
+   "hepsi": [
+    429,
+    17.2
+   ],
+   "seçim": [
+    293,
+    20.2
+   ],
+   "sınama": [
+    136,
+    11.2
+   ]
+  },
+  "PFO": {
+   "hepsi": [
+    13,
+    16.4
+   ],
+   "seçim": [
+    9,
+    13.7
+   ],
+   "sınama": [
+    4,
+    null
+   ]
+  }
+ }
+}
